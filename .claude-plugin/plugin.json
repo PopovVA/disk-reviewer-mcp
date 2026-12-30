@@ -1,0 +1,31 @@
+{
+  "name": "disk-reviewer",
+  "version": "1.0.0",
+  "description": "Review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
+  "author": {
+    "name": "Apis Systems LLC",
+    "email": "support@apissystems.dev",
+    "url": "https://apissystems.dev"
+  },
+  "homepage": "https://diskreviewer.com",
+  "repository": "https://github.com/PopovVA/disk-reviewer-mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "macos",
+    "disk-cleanup",
+    "xcode",
+    "developer-junk",
+    "mcp",
+    "worktrees",
+    "storage"
+  ],
+  "mcpServers": {
+    "disk-reviewer": {
+      "command": "bash",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/run.sh"],
+      "env": {
+        "DISK_REVIEWER_CAMPAIGN": "claude_plugin"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "manifest_version": "0.3",
+  "name": "disk-reviewer",
+  "display_name": "Disk Reviewer",
+  "version": "1.0.0",
+  "description": "Review-first, 100% local macOS disk audit for developers: inspect Xcode, Simulators, Flutter, npm, Gradle, pub-cache, Android, AI agent worktrees, and large files.",
+  "long_description": "Disk Reviewer runs a strictly read-only, 100% local macOS disk audit powered by DiskReviewerCore. It finds reclaimable Caches, Logs, Large Files, and Developer Junk (Xcode DerivedData, ModuleCache, Archives with dSYM caution warnings, DeviceSupport, Simulators, Flutter builds, npm/npx, Gradle, Dart pub-cache, Android emulators & system images, extra nvm/fvm/NDK versions, and AI coding agent worktrees), renders an interactive editorial report, and hands off to Disk Reviewer for macOS for Trash-only review and cleanup.",
+  "author": {
+    "name": "Apis Systems LLC",
+    "email": "support@apissystems.dev",
+    "url": "https://apissystems.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PopovVA/disk-reviewer-mcp"
+  },
+  "homepage": "https://diskreviewer.com",
+  "documentation": "https://github.com/PopovVA/disk-reviewer-mcp#readme",
+  "support": "https://apissystems.dev/support",
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "scripts/disk-reviewer-mcp",
+    "mcp_config": {
+      "command": "${__dirname}/scripts/disk-reviewer-mcp",
+      "args": [],
+      "env": {
+        "DISK_REVIEWER_CAMPAIGN": "claude_desktop"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "scan_disk_overview",
+      "description": "Read-only local audit of startup volume capacity, Home Caches/Logs, and all Developer Junk categories with interactive report UI."
+    },
+    {
+      "name": "scan_developer_junk",
+      "description": "Read-only audit of macOS developer build detritus and AI agent worktrees classified by safe/review/caution risk tiers."
+    },
+    {
+      "name": "scan_large_files",
+      "description": "Read-only bounded Home walk for large regular files (skips symlinks, protected stores, opaque packages, and iCloud placeholders)."
+    },
+    {
+      "name": "open_disk_reviewer",
+      "description": "Opens Disk Reviewer for macOS at the chosen section for Trash-only review, or opens the App Store listing if not installed."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin"]
+  },
+  "keywords": ["macos", "disk", "cleanup", "xcode", "developer-junk", "mcp", "storage"]
+}

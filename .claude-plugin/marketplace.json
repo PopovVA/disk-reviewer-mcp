@@ -1,0 +1,26 @@
+{
+  "name": "disk-reviewer-marketplace",
+  "owner": {
+    "name": "Apis Systems LLC",
+    "email": "support@apissystems.dev",
+    "url": "https://apissystems.dev"
+  },
+  "metadata": {
+    "description": "Official Disk Reviewer plugin marketplace for Claude Code — review-first, 100% local macOS disk audits."
+  },
+  "plugins": [
+    {
+      "name": "disk-reviewer",
+      "source": "./",
+      "description": "Review-first, 100% local macOS disk audit (Xcode, Simulators, Flutter, npm, Gradle, pub-cache, Android, AI agent worktrees, large files).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Apis Systems LLC",
+        "url": "https://apissystems.dev"
+      },
+      "homepage": "https://diskreviewer.com",
+      "repository": "https://github.com/PopovVA/disk-reviewer-mcp",
+      "category": "utilities"
+    }
+  ]
+}

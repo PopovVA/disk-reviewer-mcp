@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "disk-reviewer",
+  "version": "1.0.0",
+  "description": "Review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
+  "author": {
+    "name": "Apis Systems LLC",
+    "url": "https://apissystems.dev"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Disk Reviewer",
+        "shortDescription": "Local macOS disk & dev audit",
+        "longDescription": "Audit macOS disk space locally without destructive shell commands. Inspect Xcode DerivedData, Simulators, Archives (.xcarchive caution), Flutter builds, npm, Gradle, pub-cache, Android emulators, extra SDK versions, AI agent worktrees, and large files, then review and move chosen items to the Trash in Disk Reviewer for macOS.",
+        "developerName": "Apis Systems LLC",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Audit my Mac's disk space and show what developer junk can be safely reclaimed"
+      }
+    }
+  }
+}

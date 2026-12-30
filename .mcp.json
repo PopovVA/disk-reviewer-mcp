@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "disk-reviewer": {
+      "command": "bash",
+      "args": ["./scripts/run.sh"],
+      "env": {
+        "DISK_REVIEWER_CAMPAIGN": "mcp_plugin"
+      }
+    }
+  }
+}
