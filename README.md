@@ -83,3 +83,7 @@ Add to `~/.cursor/mcp.json`:
 
 - macOS 13.0 (Ventura) or newer (`arm64` Apple Silicon or `x86_64` Intel)
 - Support: [support@apissystems.dev](mailto:support@apissystems.dev) · [apissystems.dev/support](https://apissystems.dev/support) · [Privacy Policy](https://apissystems.dev/privacy)
+
+## Glama MCP Directory
+
+Disk Reviewer MCP is listed on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/PopovVA/disk-reviewer-mcp) where you can browse its tool definitions, inspect its quality score, and test it with [MCP Inspector](https://glama.ai/mcp/inspector).
