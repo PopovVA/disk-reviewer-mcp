@@ -9,7 +9,7 @@
   },
   "homepage": "https://diskreviewer.com",
   "repository": "https://github.com/PopovVA/disk-reviewer-mcp",
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": [
     "macos",
     "disk-cleanup",

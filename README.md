@@ -87,3 +87,7 @@ Add to `~/.cursor/mcp.json`:
 ## Glama MCP Directory
 
 Disk Reviewer MCP is listed on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/PopovVA/disk-reviewer-mcp) where you can browse its tool definitions, inspect its quality score, and test it with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## License
+
+This MCP plugin distribution repository (manifests, skill, rules, launcher script, and interactive report UI) is licensed under the [MIT License](LICENSE). The **Disk Reviewer** macOS and iOS apps (`id6793253430`) and `DiskReviewerCore` remain proprietary software of Apis Systems LLC.
