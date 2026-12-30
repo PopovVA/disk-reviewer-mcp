@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "disk-reviewer": {
-      "command": "bash",
-      "args": ["./scripts/run.sh"],
+      "command": "node",
+      "args": ["./dist/index.js"],
       "env": {
         "DISK_REVIEWER_CAMPAIGN": "mcp_plugin"
       }

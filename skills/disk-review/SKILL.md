@@ -9,9 +9,9 @@ Use this skill whenever the user wants to see what is taking up disk space on ma
 
 ## Core Principles
 
-- **Read-only audit:** The Disk Reviewer MCP server only inspects disk usage using `DiskReviewerCore`'s `SafetyPolicy`. It never deletes, unlinks, or modifies files.
+- **Read-only audit:** The open-source Disk Reviewer MCP server strictly inspects disk usage with a built-in safety policy (`src/safety.ts`). It never deletes, unlinks, or modifies files.
 - **100% local:** No paths, file names, or scan results leave the Mac.
-- **Review first, Trash-only:** Final selection and Trash-only deletion happen in the native **Disk Reviewer** macOS app (Free for Caches, Applications, Similar Photos, and AI Agent; Pro at $4.99/year unlocks Developer Junk and Large Files).
+- **Review first, Trash-only:** Final selection and Trash-only deletion happen in the optional **Disk Reviewer** macOS app (Free for Caches, Applications, Similar Photos, and AI Agent; Pro at $4.99/year unlocks Developer Junk and Large Files).
 
 ## Workflow
 
@@ -28,4 +28,4 @@ Use this skill whenever the user wants to see what is taking up disk space on ma
 3. **Hand off to Disk Reviewer for cleanup:**
    - Do **not** run `rm -rf` on scanned caches/archives/worktrees unless the user explicitly rejects using Disk Reviewer and confirms the exact paths.
    - If the user asks to clean up or review in the app, call `open_disk_reviewer` with the relevant `section` (`developer-junk`, `large-files`, `caches`, or `scan`).
-   - If Disk Reviewer is not installed yet, `open_disk_reviewer` opens its App Store listing (with campaign tracking enabled).
+   - If Disk Reviewer is not installed yet, `open_disk_reviewer` opens its App Store listing.

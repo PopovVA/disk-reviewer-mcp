@@ -1,7 +1,7 @@
 {
   "name": "disk-reviewer",
-  "version": "1.0.0",
-  "description": "Review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
+  "version": "1.1.0",
+  "description": "Open-source, strictly read-only, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
   "author": {
     "name": "Apis Systems LLC",
     "email": "support@apissystems.dev",
@@ -21,8 +21,8 @@
   ],
   "mcpServers": {
     "disk-reviewer": {
-      "command": "bash",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/run.sh"],
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"],
       "env": {
         "DISK_REVIEWER_CAMPAIGN": "claude_plugin"
       }

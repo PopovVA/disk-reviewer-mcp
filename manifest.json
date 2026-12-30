@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "disk-reviewer",
   "display_name": "Disk Reviewer",
-  "version": "1.0.0",
-  "description": "Review-first, 100% local macOS disk audit for developers: inspect Xcode, Simulators, Flutter, npm, Gradle, pub-cache, Android, AI agent worktrees, and large files.",
-  "long_description": "Disk Reviewer runs a strictly read-only, 100% local macOS disk audit powered by DiskReviewerCore. It finds reclaimable Caches, Logs, Large Files, and Developer Junk (Xcode DerivedData, ModuleCache, Archives with dSYM caution warnings, DeviceSupport, Simulators, Flutter builds, npm/npx, Gradle, Dart pub-cache, Android emulators & system images, extra nvm/fvm/NDK versions, and AI coding agent worktrees), renders an interactive editorial report, and hands off to Disk Reviewer for macOS for Trash-only review and cleanup.",
+  "version": "1.1.0",
+  "description": "Open-source, strictly read-only, 100% local macOS disk audit MCP server for developers: inspect Xcode, Simulators, Flutter, npm, Gradle, pub-cache, Android, AI agent worktrees, and large files.",
+  "long_description": "Disk Reviewer MCP is an open-source (MIT), strictly read-only, 100% local macOS disk audit server. It finds reclaimable Caches, Logs, Large Files, and Developer Junk (Xcode DerivedData, ModuleCache, Archives with dSYM caution warnings, DeviceSupport, Simulators, Flutter builds, npm/npx, Gradle, Dart pub-cache, Android emulators & system images, extra nvm/fvm/NDK versions, and AI coding agent worktrees), renders an interactive MCP App audit report, and optionally hands off to Disk Reviewer for macOS for Trash-only review and cleanup.",
   "author": {
     "name": "Apis Systems LLC",
     "email": "support@apissystems.dev",
@@ -17,13 +17,14 @@
   "homepage": "https://diskreviewer.com",
   "documentation": "https://github.com/PopovVA/disk-reviewer-mcp#readme",
   "support": "https://apissystems.dev/support",
+  "license": "MIT",
   "icon": "icon.png",
   "server": {
-    "type": "binary",
-    "entry_point": "scripts/disk-reviewer-mcp",
+    "type": "node",
+    "entry_point": "dist/index.js",
     "mcp_config": {
-      "command": "${__dirname}/scripts/disk-reviewer-mcp",
-      "args": [],
+      "command": "node",
+      "args": ["${__dirname}/dist/index.js"],
       "env": {
         "DISK_REVIEWER_CAMPAIGN": "claude_desktop"
       }
@@ -40,7 +41,7 @@
     },
     {
       "name": "scan_large_files",
-      "description": "Read-only bounded Home walk for large regular files (skips symlinks, protected stores, opaque packages, and iCloud placeholders)."
+      "description": "Read-only bounded Home walk for large regular files (skips symlinks, protected stores, opaque packages, and cloud placeholders)."
     },
     {
       "name": "open_disk_reviewer",

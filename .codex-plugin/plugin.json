@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "disk-reviewer",
-  "version": "1.0.0",
-  "description": "Review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
+  "version": "1.1.0",
+  "description": "Open-source, review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
   "author": {
     "name": "Apis Systems LLC",
     "url": "https://apissystems.dev"

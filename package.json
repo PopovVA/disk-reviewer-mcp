@@ -1,0 +1,60 @@
+{
+  "name": "disk-reviewer-mcp",
+  "version": "1.1.0",
+  "description": "Open-source, strictly read-only, 100% local macOS disk audit MCP server for developers (Xcode, Simulators, Flutter, npm, Gradle, pub-cache, Android, AI agent worktrees, caches/logs, and large files).",
+  "license": "MIT",
+  "type": "module",
+  "author": "Apis Systems LLC <support@apissystems.dev>",
+  "homepage": "https://diskreviewer.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PopovVA/disk-reviewer-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PopovVA/disk-reviewer-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "macos",
+    "disk-cleanup",
+    "developer-tools",
+    "xcode",
+    "worktrees",
+    "storage"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "dist/index.js",
+  "bin": {
+    "disk-reviewer-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "skills",
+    "rules",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build:ui": "node ui/build.mjs",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:ui && npm run build:server",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.7.3"
+  }
+}
